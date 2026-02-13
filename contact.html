@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrostByte Gaming | Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.png" alt="FrostByte Gaming Logo" class="logo">
+            <h1>FrostByte Gaming</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h2>Get In Touch</h2>
+            <p>We'd love to hear from you!</p>
+        </section>
+
+        <div class="contact-container">
+            <section class="contact-info">
+                <h3>Contact Details</h3>
+                <ul>
+                    <li><strong>📍 Address:</strong> 123 Pixel Lane, Suite 400, Gamer City, 90210</li>
+                    <li><strong>📞 Phone:</strong> +1 (555) 789-1234</li>
+                    <li><strong>📧 Email:</strong> support@frostbyte.gg</li>
+                    <li><strong>🕒 Business Hours:</strong> Mon-Fri: 9am - 6pm (PST)</li>
+                </ul>
+            </section>
+
+            <section class="contact-form-section">
+                <h3>Send a Message</h3>
+                <form id="contactForm">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="subject">Subject:</label>
+                    <select id="subject" name="subject">
+                        <option value="general">General Inquiry</option>
+                        <option value="support">Technical Support</option>
+                        <option value="sales">Sales</option>
+                        <option value="wholesale">Wholesale</option>
+                    </select>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+
+                    <label>
+                        <input type="checkbox" id="newsletter" name="newsletter"> Subscribe to our newsletter
+                    </label>
+
+                    <button type="submit" class="btn">Submit</button>
+                </form>
+                <div id="formFeedback" class="form-feedback"></div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 FrostByte Gaming. All rights reserved.</p>
+        <p>📍 123 Pixel Lane, Gamer City | 📧 support@frostbyte.gg</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrostByte Gaming | Products</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.png" alt="FrostByte Gaming Logo" class="logo">
+            <h1>FrostByte Gaming</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h2>Our Gear</h2>
+            <p>Performance you can feel. Style you can see.</p>
+        </section>
+
+        <section class="product-grid">
+            <!-- Product Card 1 -->
+            <div class="product-card">
+                <img src="images/keyboard.jpg" alt="FrostByte Mecha Keyboard" onerror="this.src='https://via.placeholder.com/300x200?text=Keyboard'">
+                <h3>FrostByte Mecha Keyboard</h3>
+                <p class="description">Mechanical switches with RGB backlighting and aluminum frame.</p>
+                <p class="price">$129.99</p>
+                <button class="btn add-to-cart" data-product="Mecha Keyboard">Add to Cart</button>
+            </div>
+            <!-- Product Card 2 -->
+            <div class="product-card">
+                <img src="images/mouse.jpg" alt="FrostByte X1 Mouse" onerror="this.src='https://via.placeholder.com/300x200?text=Gaming+Mouse'">
+                <h3>FrostByte X1 Wireless Mouse</h3>
+                <p class="description">16,000 DPI sensor, ultralight design, 70hr battery life.</p>
+                <p class="price">$79.99</p>
+                <button class="btn add-to-cart" data-product="X1 Mouse">Add to Cart</button>
+            </div>
+            <!-- Product Card 3 -->
+            <div class="product-card">
+                <img src="images/headset.jpg" alt="FrostByte Arctic Headset" onerror="this.src='https://via.placeholder.com/300x200?text=Headset'">
+                <h3>FrostByte Arctic Headset</h3>
+                <p class="description">7.1 surround sound, noise-canceling mic, memory foam ear cushions.</p>
+                <p class="price">$99.99</p>
+                <button class="btn add-to-cart" data-product="Arctic Headset">Add to Cart</button>
+            </div>
+            <!-- Product Card 4 -->
+            <div class="product-card">
+                <img src="images/mousepad.jpg" alt="FrostByte XL Mousepad" onerror="this.src='https://via.placeholder.com/300x200?text=Mousepad'">
+                <h3>FrostByte XL RGB Mousepad</h3>
+                <p class="description">Extended size, micro-textured surface, RGB lighting.</p>
+                <p class="price">$39.99</p>
+                <button class="btn add-to-cart" data-product="XL Mousepad">Add to Cart</button>
+            </div>
+        </section>
+
+        <!-- Table for comparison -->
+        <section class="comparison">
+            <h3>Product Comparison</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Connectivity</th>
+                        <th>RGB</th>
+                        <th>Warranty</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Mecha Keyboard</td>
+                        <td>Wired USB-C</td>
+                        <td>Yes</td>
+                        <td>2 Years</td>
+                    </tr>
+                    <tr>
+                        <td>X1 Mouse</td>
+                        <td>Wireless / Wired</td>
+                        <td>Yes</td>
+                        <td>2 Years</td>
+                    </tr>
+                    <tr>
+                        <td>Arctic Headset</td>
+                        <td>Wireless / 3.5mm</td>
+                        <td>No</td>
+                        <td>1 Year</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 FrostByte Gaming. All rights reserved.</p>
+        <p>📍 123 Pixel Lane, Gamer City | 📧 support@frostbyte.gg</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
